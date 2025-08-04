@@ -1,0 +1,66 @@
+.total-tasks {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.total-tasks .header {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ddd;
+}
+
+.total-tasks .header h4 { 
+  display: flex; 
+  align-items: center;
+  gap: 10px;
+  margin: 0; 
+}
+
+.total-tasks .task-count-header {
+  font-size: 14px;
+  background: #e0e0e0;
+  color: #555;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: normal;
+}
+
+.total-tasks .ellipsis-icon {
+  font-size: 24px;
+  color: #888;
+  cursor: pointer;
+}
+
+.total-tasks .stats {
+  display: flex;
+  gap: 20px;
+}
+
+.task-stat {
+  flex: 1;
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+}
+
+.task-stat span {
+  display: block;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.task-stat.red { background: #ff7e7d; }
+.task-stat.orange { background: #f5a623; }
+.task-stat.blue { background: #4a90e2; }
+.task-stat.gray { background: #9b9b9b; }
+.task-stat.green { background: #7ed6a6; }
+.task-stat.teal { background: #20c997; }
